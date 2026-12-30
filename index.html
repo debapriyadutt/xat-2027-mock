@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XAT 2027 Mock Portal — 4 Full Mocks + 7 Official PYQ Papers (2020–2026)</title>
+  <meta name="description" content="Complete XAT 2027 CBT Mock Portal featuring 4 original XAT 2027 mocks and 7 verified XAT previous year papers (2020–2026) with calibrated per-question timers, instant step-by-step solutions, skip-penalty tracking, calculator, and XLRI percentile estimator." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314213D'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='20' fill='%23F59E0B'%3EX%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ================= LANDING / MULTI-MOCK LOBBY ================= -->
+  <div id="view-lobby" class="lobby-wrap">
+    <nav class="lobby-nav">
+      <div class="brand">
+        <div class="brand-mark">X</div>
+        <div>
+          XAT 2027 Exam Studio
+          <span class="brand-sub">4 Original Mocks + 7 Verified PYQ Papers (2020–2026)</span>
+        </div>
+      </div>
+      <div style="display:flex;gap:0.45rem;align-items:center;flex-wrap:wrap;">
+        <button class="btn btn-sm btn-ghost" id="btn-theme-lobby" aria-label="Toggle color theme">Theme</button>
+      </div>
+    </nav>
+
+    <div id="resume-banner" class="resume-banner hidden">
+      <div>
+        <strong id="resume-title">Saved mock attempt found</strong>
+        <span id="resume-summary">Resume exactly where you left off.</span>
+      </div>
+      <div style="display:flex;gap:0.5rem;">
+        <button class="btn btn-sm btn-danger" id="btn-discard-save">Discard</button>
+        <button class="btn btn-sm btn-accent" id="btn-resume-save">Resume Attempt</button>
+      </div>
+    </div>
+
+    <section class="hero">
+      <div>
+        <h1>Master XAT 2027 with 11 full-length mocks &amp; PYQ papers.</h1>
+        <p class="hero-lead">
+          Practice <strong>4 original XAT 2027 mocks</strong> crafted around the updated 95-question / 12-skip format alongside <strong>7 verified XAT previous year papers (2020–2026)</strong>. Every single question carries a calibrated XAT target timer and a step-by-step solution right underneath.
+        </p>
+
+        <div class="meta-strip">
+          <div class="meta-item"><div class="meta-val">11</div><div class="meta-lbl">Full Mocks &amp; PYQs</div></div>
+          <div class="meta-item"><div class="meta-val">180m</div><div class="meta-lbl">170m P1 + 10m GK</div></div>
+          <div class="meta-item"><div class="meta-val">+1 / −¼</div><div class="meta-lbl">Part 1 scoring</div></div>
+          <div class="meta-item"><div class="meta-val">−0.10</div><div class="meta-lbl">Skip penalty rule</div></div>
+        </div>
+
+        <div style="font-size:0.84rem;color:var(--text-muted);line-height:1.55;">
+          Includes split-pane RC &amp; Poem reading, authentic XLRI Decision Making caselets, inline SVG charts &amp; geometry diagrams, floating scientific calculator, scratchpad, per-mock autosave, and XLRI BM/HRM cutoff benchmarks.
+        </div>
+      </div>
+
+      <aside class="config-card">
+        <h2>Test Settings</h2>
+        <div style="font-size:0.8rem;color:var(--text-muted);margin:-0.5rem 0 0.9rem;" id="selected-mock-label">Selected: <strong>XAT 2027 Full Mock Test 1</strong></div>
+
+        <div class="config-group">
+          <span class="config-label">Exam Mode</span>
+          <div class="seg-control" id="cfg-mode">
+            <button type="button" class="seg-btn active" data-val="guided">Guided Mock</button>
+            <button type="button" class="seg-btn" data-val="sim">Real CBT Sim</button>
+          </div>
+          <div class="config-hint" id="hint-mode">Shows full step-by-step solution immediately after each question is answered or revealed.</div>
+        </div>
+
+        <div class="config-group">
+          <span class="config-label">Part 1 Unattempted Penalty Rule</span>
+          <div class="seg-control" id="cfg-skip">
+            <button type="button" class="seg-btn active" data-val="12">12 Skips (XAT 2027)</button>
+            <button type="button" class="seg-btn" data-val="8">8 Skips (2020–26)</button>
+          </div>
+          <div class="config-hint">Auto-selects 12 for 2027 mocks and 8 for historical PYQ papers (−0.10 per extra blank; GK has 0 penalty).</div>
+        </div>
+
+        <div class="config-group">
+          <span class="config-label">Per-Question Timer Action</span>
+          <div class="seg-control" id="cfg-timer">
+            <button type="button" class="seg-btn active" data-val="soft">Alert &amp; Track Overtime</button>
+            <button type="button" class="seg-btn" data-val="strict">Auto-Lock at 0:00</button>
+          </div>
+        </div>
+
+        <div class="start-actions">
+          <button class="btn btn-primary btn-lg" id="btn-start-full">Start Selected Mock</button>
+          <div style="text-align:center;font-size:0.75rem;color:var(--text-faint);">Keyboard ready: A–E pick · Enter check · ←/→ move · F flag · Shift+C calc</div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- MULTI-MOCK LIBRARY -->
+    <section class="mock-lib" aria-label="Mock Test Library">
+      <div class="mock-lib-head">
+        <h2>Mock Test &amp; PYQ Library</h2>
+        <div class="mock-tabs" id="mock-tabs">
+          <button class="mtab active" data-cat="all">All (11)</button>
+          <button class="mtab" data-cat="original">Original XAT 2027 Mocks (4)</button>
+          <button class="mtab" data-cat="pyq">Official PYQ Papers (7)</button>
+        </div>
+      </div>
+      <div class="mock-grid" id="mock-grid"></div>
+    </section>
+
+    <!-- SECTIONAL QUICK-START (FOR SELECTED MOCK) -->
+    <section aria-label="Sectional mock practice" style="margin-top:2rem;">
+      <div style="display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.2rem;">
+        <h2 style="margin:0;font-family:var(--font-serif);font-size:1.25rem;">Quick Sectional Practice <span style="font-family:var(--font-sans);font-size:0.8rem;font-weight:600;color:var(--text-muted);" id="sec-for-label">— from XAT 2027 Full Mock Test 1</span></h2>
+      </div>
+      <div class="section-grid">
+        <div class="sec-card">
+          <div><div class="sec-tag">Part 1 · Section 1</div><h3>VALR</h3><p>Reading Comprehension, Poem, Critical Reasoning, Para Jumbles, Grammar &amp; Vocab.</p></div>
+          <div class="sec-foot"><span class="mono">~53–55m</span><button class="btn btn-sm" data-start-sec="VALR">Practice →</button></div>
+        </div>
+        <div class="sec-card">
+          <div><div class="sec-tag">Part 1 · Section 2</div><h3>Decision Making</h3><p>Realistic ethical, HR, business strategy, governance &amp; analytical caselets.</p></div>
+          <div class="sec-foot"><span class="mono">~52–54m</span><button class="btn btn-sm" data-start-sec="DM">Practice →</button></div>
+        </div>
+        <div class="sec-card">
+          <div><div class="sec-tag">Part 1 · Section 3</div><h3>QADI</h3><p>Arithmetic, Algebra, Geometry, Number System, Modern Math &amp; Data Interpretation.</p></div>
+          <div class="sec-foot"><span class="mono">~60–63m</span><button class="btn btn-sm" data-start-sec="QADI">Practice →</button></div>
+        </div>
+        <div class="sec-card">
+          <div><div class="sec-tag">Part 2 · Separate</div><h3>General Knowledge</h3><p>Current Affairs &amp; Static GK at 30 seconds per question (0 negative marking).</p></div>
+          <div class="sec-foot"><span class="mono">10m</span><button class="btn btn-sm" data-start-sec="GK">Practice →</button></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= EXAM VIEW ================= -->
+  <div id="view-exam" class="exam-shell hidden">
+    <header class="exam-topbar">
+      <div class="top-left">
+        <button class="btn btn-sm btn-ghost" id="btn-back-lobby" title="Save & return to lobby">← Library</button>
+        <div class="sec-tabs" id="sec-tabs"></div>
+      </div>
+
+      <div class="top-timers">
+        <div class="timer-box q-timer" id="q-timer-box" title="Target time for current question">
+          <div>
+            <span class="timer-lbl">Q Timer</span>
+            <span class="timer-val" id="q-timer-val">03:00</span>
+          </div>
+          <div class="q-prog-track"><div class="q-prog-fill" id="q-prog-fill" style="width:100%"></div></div>
+        </div>
+        <div class="timer-box" id="total-timer-box" title="Remaining overall time for current part">
+          <div>
+            <span class="timer-lbl" id="total-timer-lbl">Part 1</span>
+            <span class="timer-val" id="total-timer-val">170:00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button class="btn btn-sm btn-icon" id="btn-pause" title="Pause / Resume timers">Pause</button>
+        <button class="btn btn-sm btn-icon" id="btn-calc" title="On-screen Calculator (Shift+C)">Calc</button>
+        <button class="btn btn-sm btn-icon" id="btn-scratch" title="Rough Sheet">Notes</button>
+        <button class="btn btn-sm btn-icon" id="btn-sound" title="Toggle timer chime">Mute</button>
+        <button class="btn btn-sm btn-icon" id="btn-theme-exam" title="Toggle theme">Theme</button>
+        <button class="btn btn-sm btn-icon" id="btn-pal-toggle" title="Question palette">Grid</button>
+        <button class="btn btn-sm btn-primary" id="btn-submit-open">Submit</button>
+      </div>
+    </header>
+
+    <div class="exam-body">
+      <main id="workspace" class="workspace"></main>
+
+      <aside id="palette-sidebar" class="palette-sidebar">
+        <div class="pal-head">
+          <h3>Question Palette</h3>
+          <button class="btn btn-sm btn-ghost pal-close" id="btn-pal-close">✕</button>
+        </div>
+        <div class="pal-stats" id="pal-stats"></div>
+        <div class="pal-penalty" id="pal-penalty"></div>
+        <div class="pal-filters" id="pal-filters">
+          <button class="pf-btn active" data-filter="all">All</button>
+          <button class="pf-btn" data-filter="unanswered">Blank</button>
+          <button class="pf-btn" data-filter="flagged">Flagged</button>
+          <button class="pf-btn" data-filter="wrong" id="pf-wrong">Wrong</button>
+        </div>
+        <div class="pal-grid-wrap" id="pal-grid-wrap"></div>
+        <div class="pal-foot">
+          <button class="btn btn-sm" id="btn-switch-part">Go to Part 2 (GK) →</button>
+          <button class="btn btn-sm btn-primary" id="btn-submit-pal">Finish &amp; Analyze</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- ================= RESULTS VIEW ================= -->
+  <div id="view-results" class="results-wrap hidden">
+    <nav class="lobby-nav">
+      <div class="brand">
+        <div class="brand-mark">X</div>
+        <div>
+          XAT 2027 Performance Report
+          <span class="brand-sub" id="res-subtitle">Full Mock Analysis</span>
+        </div>
+      </div>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+        <button class="btn btn-sm" id="btn-retake-wrong">Retake Wrong/Skipped</button>
+        <button class="btn btn-sm btn-primary" id="btn-new-mock">Back to Mock Library</button>
+      </div>
+    </nav>
+    <div id="results-content"></div>
+  </div>
+
+  <!-- ================= FLOATING CALCULATOR ================= -->
+  <div id="calc-modal" class="float-tool hidden" role="dialog" aria-label="On-screen Calculator">
+    <div class="float-head" id="calc-drag-head">
+      <span>XAT Scientific Calc</span>
+      <button class="btn btn-sm btn-ghost" id="btn-calc-close" style="padding:0.1rem 0.35rem;">✕</button>
+    </div>
+    <div class="calc-display">
+      <div class="calc-expr" id="calc-expr"></div>
+      <div class="calc-val" id="calc-val">0</div>
+    </div>
+    <div class="calc-keys" id="calc-keys">
+      <button class="ck" data-k="C">C</button>
+      <button class="ck" data-k="BS">⌫</button>
+      <button class="ck" data-k="SQRT">√</button>
+      <button class="ck ck-op" data-k="/">÷</button>
+      <button class="ck" data-k="7">7</button>
+      <button class="ck" data-k="8">8</button>
+      <button class="ck" data-k="9">9</button>
+      <button class="ck ck-op" data-k="*">×</button>
+      <button class="ck" data-k="4">4</button>
+      <button class="ck" data-k="5">5</button>
+      <button class="ck" data-k="6">6</button>
+      <button class="ck ck-op" data-k="-">−</button>
+      <button class="ck" data-k="1">1</button>
+      <button class="ck" data-k="2">2</button>
+      <button class="ck" data-k="3">3</button>
+      <button class="ck ck-op" data-k="+">+</button>
+      <button class="ck" data-k="0">0</button>
+      <button class="ck" data-k=".">.</button>
+      <button class="ck" data-k="%">%</button>
+      <button class="ck ck-eq" data-k="=">=</button>
+      <button class="ck" data-k="(">(</button>
+      <button class="ck" data-k=")">)</button>
+      <button class="ck" data-k="POW2">x²</button>
+      <button class="ck" data-k="INV">1/x</button>
+    </div>
+  </div>
+
+  <!-- ================= FLOATING SCRATCHPAD ================= -->
+  <div id="scratch-modal" class="float-tool hidden" role="dialog" aria-label="Rough sheet scratchpad">
+    <div class="float-head" id="scratch-drag-head">
+      <span>Rough Sheet (Auto-saved)</span>
+      <div style="display:flex;gap:0.2rem;">
+        <button class="btn btn-sm btn-ghost" id="btn-scratch-clear" style="padding:0.1rem 0.35rem;">Clear</button>
+        <button class="btn btn-sm btn-ghost" id="btn-scratch-close" style="padding:0.1rem 0.35rem;">✕</button>
+      </div>
+    </div>
+    <textarea id="scratch-area" class="scratch-area" placeholder="Jot calculations, DM tradeoffs, RC maps, or elimination notes here..."></textarea>
+  </div>
+
+  <!-- ================= SUBMIT CONFIRM MODAL ================= -->
+  <div id="submit-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="submit-modal-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="submit-modal-title">Submit Mock Attempt?</h3>
+        <button class="btn btn-sm btn-ghost" id="btn-submit-cancel">✕</button>
+      </div>
+      <div class="modal-body" id="submit-summary"></div>
+      <div class="modal-foot">
+        <button class="btn" id="btn-submit-continue">Keep Practicing</button>
+        <button class="btn btn-primary" id="btn-submit-confirm">Submit &amp; View Report</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="loading-overlay" class="loading-overlay hidden"><div class="loading-pill" id="loading-text">Loading mock paper…</div></div>
+
+  <!-- Registry + Engine (individual mock JS files lazy-load on demand) -->
+  <script src="data/registry.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

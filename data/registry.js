@@ -1,0 +1,148 @@
+// Central Registry of all 11 XAT Mocks (4 Original XAT 2027 Mocks + 7 Verified Official PYQ Papers)
+window.XAT_MOCKS = window.XAT_MOCKS || {};
+
+window.XAT_MOCK_REGISTRY = [
+  {
+    "id": "mock-2027-1",
+    "file": "data/mocks/mock-2027-1.js",
+    "category": "original",
+    "badge": "Mock 1 · 2027",
+    "title": "XAT 2027 Full Mock Test 1",
+    "subtitle": "Balanced XLRI pattern · 4 RCs, Poem, 7 DM caselets, 2 SVG DI sets & 2026 GK",
+    "year": 2027,
+    "difficulty": "Moderate",
+    "defaultSkipLimit": 12,
+    "expectedQs": 95,
+    "durationMin": 180
+  },
+  {
+    "id": "mock-2027-2",
+    "file": "data/mocks/mock-2027-2.js",
+    "category": "original",
+    "badge": "Mock 2 · 2027",
+    "title": "XAT 2027 Full Mock Test 2",
+    "subtitle": "AI ethics, corporate governance, high-yield arithmetic/geometry & fresh 2026 GK",
+    "year": 2027,
+    "difficulty": "Moderate",
+    "defaultSkipLimit": 12,
+    "expectedQs": 95,
+    "durationMin": 180
+  },
+  {
+    "id": "mock-2027-3",
+    "file": "data/mocks/mock-2027-3.js",
+    "category": "original",
+    "badge": "Mock 3 · 2027",
+    "title": "XAT 2027 Full Mock Test 3",
+    "subtitle": "Tough QADI edition · Deep \"IF TRUE\" DM sets, abstract RCs & tricky Number System",
+    "year": 2027,
+    "difficulty": "Difficult",
+    "defaultSkipLimit": 12,
+    "expectedQs": 95,
+    "durationMin": 180
+  },
+  {
+    "id": "mock-2027-4",
+    "file": "data/mocks/mock-2027-4.js",
+    "category": "original",
+    "badge": "Mock 4 · 2027",
+    "title": "XAT 2027 Full Mock Test 4",
+    "subtitle": "Lengthy VALR & Ethics sprint · Final dress-rehearsal mock with full 2026 GK wrap",
+    "year": 2027,
+    "difficulty": "Moderate–Difficult",
+    "defaultSkipLimit": 12,
+    "expectedQs": 95,
+    "durationMin": 180
+  },
+  {
+    "id": "pyq-2026",
+    "file": "data/mocks/pyq-2026.js",
+    "category": "pyq",
+    "badge": "PYQ · XAT 2026",
+    "title": "XAT 2026 Official PYQ Paper",
+    "subtitle": "Verified Jan 4, 2026 archive: DM 21/21, QADI 25/28, GK 20/20 + 8 standalone VALR",
+    "year": 2026,
+    "difficulty": "Moderate–Difficult",
+    "defaultSkipLimit": 8,
+    "expectedQs": 74,
+    "durationMin": 132
+  },
+  {
+    "id": "pyq-2025",
+    "file": "data/mocks/pyq-2025.js",
+    "category": "pyq",
+    "badge": "PYQ · XAT 2025",
+    "title": "XAT 2025 Official PYQ Paper",
+    "subtitle": "Verified Jan 5, 2025 archive: DM 21/21, QADI 25/28, GK 20/20 + 6 standalone VALR",
+    "year": 2025,
+    "difficulty": "Moderate",
+    "defaultSkipLimit": 8,
+    "expectedQs": 72,
+    "durationMin": 125
+  },
+  {
+    "id": "pyq-2024",
+    "file": "data/mocks/pyq-2024.js",
+    "category": "pyq",
+    "badge": "PYQ · XAT 2024",
+    "title": "XAT 2024 Official PYQ Paper",
+    "subtitle": "Verified Jan 7, 2024 archive: DM 21/21, QADI 28/28, GK 25/25 + 11 standalone VALR",
+    "year": 2024,
+    "difficulty": "Difficult",
+    "defaultSkipLimit": 8,
+    "expectedQs": 85,
+    "durationMin": 138
+  },
+  {
+    "id": "pyq-2023",
+    "file": "data/mocks/pyq-2023.js",
+    "category": "pyq",
+    "badge": "PYQ · XAT 2023",
+    "title": "XAT 2023 Official PYQ Paper",
+    "subtitle": "Verified Jan 8, 2023 archive: DM 22/22, QADI 22/28, GK 25/25 + 12 standalone VALR",
+    "year": 2023,
+    "difficulty": "Moderate–Difficult",
+    "defaultSkipLimit": 8,
+    "expectedQs": 81,
+    "durationMin": 139
+  },
+  {
+    "id": "pyq-2022",
+    "file": "data/mocks/pyq-2022.js",
+    "category": "pyq",
+    "badge": "PYQ · XAT 2022",
+    "title": "XAT 2022 Official PYQ Paper",
+    "subtitle": "Verified Jan 2, 2022 archive: DM 21/21, QADI 22/28, GK 25/25 + 11 standalone VALR",
+    "year": 2022,
+    "difficulty": "Moderate",
+    "defaultSkipLimit": 8,
+    "expectedQs": 79,
+    "durationMin": 133
+  },
+  {
+    "id": "pyq-2021",
+    "file": "data/mocks/pyq-2021.js",
+    "category": "pyq",
+    "badge": "PYQ · XAT 2021",
+    "title": "XAT 2021 Official PYQ Paper",
+    "subtitle": "Verified Jan 3, 2021 archive: DM 21/21, QADI 25/28, GK 24/25 + 9 standalone VALR",
+    "year": 2021,
+    "difficulty": "Moderate–Difficult",
+    "defaultSkipLimit": 8,
+    "expectedQs": 79,
+    "durationMin": 137
+  },
+  {
+    "id": "pyq-2020",
+    "file": "data/mocks/pyq-2020.js",
+    "category": "pyq",
+    "badge": "PYQ · XAT 2020",
+    "title": "XAT 2020 Official PYQ Paper",
+    "subtitle": "Verified Jan 5, 2020 archive: DM 21/21, QADI 28/28, GK 25/25 + 12 standalone VALR",
+    "year": 2020,
+    "difficulty": "Moderate",
+    "defaultSkipLimit": 8,
+    "expectedQs": 86,
+    "durationMin": 151
+  }
+];
